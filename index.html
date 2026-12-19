@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy & Eliminazione Account — Anibrary</title>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; margin: 0; padding: 32px 16px; line-height: 1.65; }
+    .container { max-width: 780px; margin: 0 auto; background: #1e293b; padding: 28px 32px; border-radius: 16px; border: 1px solid #334155; }
+    h1 { color: #ffffff; margin-top: 0; }
+    h2 { color: #a5b4fc; margin-top: 24px; font-size: 1.15rem; }
+    .badge { display: inline-block; background: #4f46e5; color: #fff; padding: 4px 10px; border-radius: 8px; font-weight: 700; font-size: 0.85rem; }
+    a { color: #818cf8; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <span class="badge">AN • Anibrary</span>
+    <h1>Privacy Policy &amp; Eliminazione Account</h1>
+    <p><em>Ultimo aggiornamento: Dicembre 2026</em></p>
+
+    <h2>1. Titolare del Trattamento e Contatti</h2>
+    <p>Il titolare del trattamento dei dati per l'applicazione <strong>Anibrary</strong> è lo sviluppatore indicato nella scheda ufficiale di Google Play Store. Contatto per richieste privacy: <a href="mailto:anibrary3@outlook.com"><strong>anibrary3@outlook.com</strong></a>.</p>
+
+    <h2>2. Tipologie di dati raccolti e basi giuridiche (GDPR Art. 6)</h2>
+    <ul>
+      <li><strong>Dati di Account (Email, Password cifrata, Nickname)</strong>: trattati per la creazione e gestione dell'account utente tramite Google Firebase Authentication (esecuzione del servizio richiesto, Art. 6(1)(b) GDPR).</li>
+      <li><strong>Dati di utilizzo locale (Preferiti, Liste, Streak, Livelli)</strong>: memorizzati sul dispositivo dell'utente per il funzionamento dell'app.</li>
+      <li><strong>Ricerche e Copertine Anime/Manga</strong>: le richieste di ricerca vengono inviate alle API pubbliche (AniList, Jikan/MyAnimeList) senza alcun dato personale identificativo. In caso di errore nel caricamento diretto di una copertina, l'app può utilizzare come fallback il proxy CDN pubblico <code>wsrv.nl</code> senza trasmettere dati personali.</li>
+    </ul>
+
+    <h2>3. Statistiche Trend Anonime (Consenso Opt-in opzionale, Art. 6(1)(a) GDPR)</h2>
+    <p>Solo se l'utente attiva volontariamente il consenso in fase di iscrizione o nelle Impostazioni (disattivato di default), Anibrary raccoglie segnali atomici anonimi sulle opere consultate. <strong>Non vengono mai raccolti UID, email, Advertising ID, coordinate GPS o cronologie individuali.</strong> L'indirizzo IP della richiesta è elaborato esclusivamente in memoria RAM lato server per determinare la macro-regione (es. IT-25) e scartato istantaneamente senza essere salvato né registrato nei log. I report rispettano il k-anonimato (minimo 15 interazioni settimanali) e i bucket temporanei vengono eliminati automaticamente dopo 90 giorni tramite policy TTL su Firestore (Region UE <code>europe-west1</code>). I dati aggregati e irreversibilmente anonimi possono essere usati per analisi statistiche e report di mercato.</p>
+
+    <h2>4. Requisito di Età</h2>
+    <p>L'iscrizione all'app è riservata a utenti di età pari o superiore a <strong>14 anni</strong> (o all'età minima prevista dal proprio Stato membro UE per il consenso digitale).</p>
+
+    <h2 id="eliminazione-account">5. Eliminazione dell'Account e dei Dati (Google Play Policy)</h2>
+    <p>Puoi eliminare definitivamente il tuo account e tutti i dati associati in qualsiasi momento in due modi:</p>
+    <ol>
+      <li><strong>Direttamente dall'app:</strong> apri <strong>Anibrary → Profilo → Account Anibrary → Elimina Account</strong> e conferma l'operazione. L'account Firebase Authentication e tutti i dati locali vengono cancellati immediatamente.</li>
+      <li><strong>Via Email (web request):</strong> se non hai più accesso all'app, scrivi a <a href="mailto:anibrary3@outlook.com?subject=Richiesta%20eliminazione%20account%20Anibrary"><strong>anibrary3@outlook.com</strong></a> dall'email registrata indicando come oggetto <em>"Richiesta eliminazione account Anibrary"</em>; provvederemo alla cancellazione entro 7 giorni lavorativi.</li>
+    </ol>
+
+    <h2>6. Diritti dell'Interessato</h2>
+    <p>Puoi esercitare in qualsiasi momento i diritti di accesso, rettifica, cancellazione, limitazione e revoca del consenso (Art. 15–22 GDPR), oltre al diritto di proporre reclamo al Garante per la protezione dei dati personali.</p>
+  </div>
+</body>
+</html>

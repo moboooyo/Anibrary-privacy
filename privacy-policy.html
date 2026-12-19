@@ -26,7 +26,7 @@
     <ul>
       <li><strong>Dati di Account (Email, Password cifrata, Nickname)</strong>: trattati per la creazione e gestione dell'account utente tramite Google Firebase Authentication (esecuzione del servizio richiesto, Art. 6(1)(b) GDPR).</li>
       <li><strong>Dati di utilizzo locale (Preferiti, Liste, Streak, Livelli)</strong>: memorizzati sul dispositivo dell'utente per il funzionamento dell'app.</li>
-      <li><strong>Ricerche Anime/Manga</strong>: inviate alle API pubbliche (AniList, Jikan/MAL, MangaDex) senza alcun dato personale identificativo.</li>
+      <li><strong>Ricerche e Copertine Anime/Manga</strong>: le richieste di ricerca vengono inviate alle API pubbliche (AniList, Jikan/MyAnimeList) senza alcun dato personale identificativo. In caso di errore nel caricamento diretto di una copertina, l'app può utilizzare come fallback il proxy CDN pubblico <code>wsrv.nl</code> senza trasmettere dati personali.</li>
     </ul>
 
     <h2>3. Statistiche Trend Anonime (Consenso Opt-in opzionale, Art. 6(1)(a) GDPR)</h2>
